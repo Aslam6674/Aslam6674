@@ -1,0 +1,25 @@
+{
+  "username": "Aslam6674",
+  "name": "Mohammad Aslam",
+  "accent": "#d7ff3c",
+  "roles": ["Full-stack developer in training", "Python & machine learning", "Karimnagar, India"],
+  "chips": ["@Aslam6674", "learning in public"],
+  "headlines": [
+    "I build projects with Python, JavaScript and AI.",
+    "Open source: CropMindAI, SignLangRecog, Spam_Detection.",
+    "Currently learning FullStack Development."
+  ],
+  "about": "I'm Mohammad Aslam, a developer from Karimnagar learning full-stack development. I work with Python, JavaScript and React, and my repos include machine learning and data projects such as spam detection, sign language recognition and crop analysis.",
+  "now": "learning full-stack development and building in public.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/aslam-mohammad-863267361", "url": "https://www.linkedin.com/in/aslam-mohammad-863267361/"},
+    {"kind": "instagram", "label": "Instagram", "handle": "@__aslam__mohammad__", "url": "https://www.instagram.com/__aslam__mohammad__/"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "CropMindAI", "description": "An AI-powered project for crop insights, built with JavaScript.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "SignLangRecog", "description": "A sign language recognition project built with JavaScript.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "Spam_Detection", "description": "A machine learning notebook that classifies messages as spam or not spam.", "language": "Jupyter Notebook", "language_color": "#DA5B0B"}
+  ],
+  "tools": ["py", "react", "nodejs"]
+}
